@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-13",
+  "lastUpdated": "2026-10-21",
   "positions": [
     {
       "id": 1724745600001,
@@ -833,6 +833,74 @@
       "desc": "Postdoc on Geodata Science and GeoAI (12–22 months). Applies spatial analytics and GeoAI to health geography research. Relevant to AI-driven geospatial analysis.",
       "addedDate": "2026-10-13",
       "source": "academictransfer.com"
+    },
+    {
+      "id": 1792540800001,
+      "institution": "European Space Agency (ESA Φ-lab)",
+      "country": "Italy",
+      "position": "Post-doc",
+      "funding": "ESA grade F2 salary (competitive, tax-exempt)",
+      "requirements": "PhD in signal processing, machine learning, EO sciences, or related\nExperience with SAR data processing and analysis\nBackground in AI/deep learning for Earth observation\nStrong programming skills (Python, PyTorch/TensorFlow)",
+      "ddl": "2026.11.04",
+      "ddl_note": "Closing: 4 November 2026 23:59 CET. Req ID: 20932",
+      "progress": "",
+      "status": "In Progress",
+      "result": "",
+      "link": "https://jobs.esa.int/job/Frascati-Internal-Research-Fellow-%28Post-Doctoral%29-in-AI-Onboard-for-Synthetic-Aperture-Radar-%28SAR%29-Missions/1069567901/",
+      "desc": "Internal Research Fellow (PostDoc) in AI Onboard for SAR Missions at ESA Φ-lab, ESRIN, Frascati. Develop AI methods for onboard SAR data processing, advance autonomous EO constellations, and contribute to cognitive cloud computing in space (3CS) for event-based replanning and tip-and-cue applications. Posted 7 Oct 2026.",
+      "addedDate": "2026-10-21",
+      "source": "jobs.esa.int"
+    },
+    {
+      "id": 1792540800002,
+      "institution": "University of Twente (Faculty ITC)",
+      "country": "Netherlands",
+      "position": "Post-doc",
+      "funding": "€4,251–€5,760/month gross (3-year contract)",
+      "requirements": "PhD in geophysics, applied geoscience, or related field\nExperience with geophysical sensing (GPR, ERT, seismic, EM)\nStrong skills in machine learning / physics-informed AI\nProgramming skills in Python or MATLAB",
+      "ddl": "2026.11.01",
+      "ddl_note": "~Nov 1, 2026; check Academic Transfer vacancy 2617 for exact date. Interviews: 16–17 Nov 2026",
+      "progress": "",
+      "status": "In Progress",
+      "result": "",
+      "link": "https://www.academictransfer.com/364264/",
+      "desc": "3-year postdoc in Geophysical Subsurface Imaging, AI, and Digital Twins at University of Twente ITC. Combine geophysical sensing (GPR, ERT, seismic, EM), physical modelling, and AI to build dynamic digital twins for subsurface monitoring and forecasting. Part of national Sectorplan Earth and Environmental Sciences (AMW) programme.",
+      "addedDate": "2026-10-21",
+      "source": "academictransfer.com"
+    },
+    {
+      "id": 1792540800003,
+      "institution": "University of California, Irvine (UCI)",
+      "country": "USA",
+      "position": "Post-doc",
+      "funding": "$69,073–$82,836/year",
+      "requirements": "PhD in hydrology, remote sensing, Earth science, or related\nExperience with satellite-based remote sensing datasets\nStrong programming and geospatial data analysis skills",
+      "ddl": "Rolling",
+      "ddl_note": "Final review date: December 31, 2026 (open until filled)",
+      "progress": "",
+      "status": "In Progress",
+      "result": "",
+      "link": "https://diversityjobs.com/career/18151525/Postdoctoral-Scholar-In-Terrestrial-Hydrology-Remote-Sensing-California-Irvine",
+      "desc": "Postdoctoral Scholar in Terrestrial Hydrology and Remote Sensing at UC Irvine. Use satellite observations of precipitation, soil moisture, and vegetation to study land surface processes. Involves time-series remote sensing data analysis to understand hydrological dynamics.",
+      "addedDate": "2026-10-21",
+      "source": "diversityjobs.com / ziprecruiter.com"
+    },
+    {
+      "id": 1792540800004,
+      "institution": "Cardiff University (School of Earth and Environmental Sciences)",
+      "country": "UK",
+      "position": "Assistant Professor",
+      "funding": "£41,064–£46,049/year (Grade 6, permanent)",
+      "requirements": "PhD in Marine Geomatics, Hydrographic Surveying, or closely related field\nTeaching experience at higher education level\nStrong research profile in marine surveying and geomatics",
+      "ddl": "2026.11.06",
+      "ddl_note": "Posted 9 Oct 2026 on jobs.ac.uk (ref DSQ691). Permanent T&S post.",
+      "progress": "",
+      "status": "In Progress",
+      "result": "",
+      "link": "https://www.jobs.ac.uk/job/DSQ691/lecturer-in-marine-geomatics",
+      "desc": "Lecturer in Marine Geomatics (Teaching and Scholarship) at Cardiff University. Teaching and scholarship in marine geomatics and hydrographic surveying at UG and PG levels. Contacts: Prof Rupert Perkins (HoD) and Dr Henrik Sass (Programme Lead). Permanent role.",
+      "addedDate": "2026-10-21",
+      "source": "jobs.ac.uk"
     }
   ]
 }
