@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-21",
+  "lastUpdated": "2026-10-23",
   "positions": [
     {
       "id": 1724745600001,
@@ -901,6 +901,23 @@
       "desc": "Lecturer in Marine Geomatics (Teaching and Scholarship) at Cardiff University. Teaching and scholarship in marine geomatics and hydrographic surveying at UG and PG levels. Contacts: Prof Rupert Perkins (HoD) and Dr Henrik Sass (Programme Lead). Permanent role.",
       "addedDate": "2026-10-21",
       "source": "jobs.ac.uk"
+    },
+    {
+      "id": 1792800001001,
+      "institution": "University of Chicago (Department of Geophysical Sciences)",
+      "country": "USA",
+      "position": "Assistant Professor",
+      "funding": "Tenure-track (salary competitive)",
+      "requirements": "PhD in Earth, Planetary, or related sciences\nCV\nCover Letter\nResearch Statement\nTeaching and Mentoring Statement\n3 Recommendation Letters (via Interfolio)",
+      "ddl": "Rolling",
+      "ddl_note": "Review started October 19, 2026; open until filled",
+      "progress": "",
+      "status": "In Progress",
+      "result": "",
+      "link": "https://aas.org/jobregister/ad/eb52707d",
+      "desc": "Tenure-track Assistant Professor position in the Department of the Geophysical Sciences. Search open to all areas of Earth and Planetary Science, including remote sensing, geohazards, land surface processes, and geomorphology. Department also running a parallel search in Earth and Planetary Materials. Applications submitted via Interfolio.",
+      "addedDate": "2026-10-23",
+      "source": "AAS Job Register / EGU Jobs"
     }
   ]
 }
