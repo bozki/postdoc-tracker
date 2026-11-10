@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-10",
   "positions": [
     {
       "id": 1724745600001,
@@ -918,6 +918,57 @@
       "desc": "Tenure-track Assistant Professor position in the Department of the Geophysical Sciences. Search open to all areas of Earth and Planetary Science, including remote sensing, geohazards, land surface processes, and geomorphology. Department also running a parallel search in Earth and Planetary Materials. Applications submitted via Interfolio.",
       "addedDate": "2026-10-23",
       "source": "AAS Job Register / EGU Jobs"
+    },
+    {
+      "id": 1793491200001,
+      "institution": "GFZ Helmholtz Centre for Geosciences (GFZ Potsdam)",
+      "country": "Germany",
+      "position": "Post-doc",
+      "funding": "Helmholtz Association, 80% FTE (~31 h/week)",
+      "requirements": "PhD in geosciences, remote sensing, geodesy, or related field\nStrong background in InSAR processing and time-series analysis\nExperience with multi-source SAR data (Sentinel-1, TerraSAR-X, NISAR, ALOS-4)\nProgramming skills (Python/MATLAB/C++)\nEnglish proficiency",
+      "ddl": "2026.12.01",
+      "ddl_note": "80% part-time position",
+      "progress": "",
+      "status": "In Progress",
+      "result": "",
+      "link": "https://www.nature.com/naturecareers/job/12866473/research-scientist-f_m_x-radar-remote-sensing-of-mining-induced-deformation-and-landslide-haz-/",
+      "desc": "Research Scientist position in radar remote sensing of mining-induced ground deformation and landslide hazards in Chile. The role involves processing and analysis of multi-temporal InSAR time-series data from NISAR, ALOS-4, Sentinel-1, and TerraSAR-X. Supervised by Prof. Mahdi Motagh's group at GFZ Potsdam. Focus on developing new evaluation methods for geohazard monitoring.",
+      "addedDate": "2026-11-10",
+      "source": "Nature Careers"
+    },
+    {
+      "id": 1793491200002,
+      "institution": "Technical University of Denmark (DTU Sustain)",
+      "country": "Denmark",
+      "position": "Post-doc",
+      "funding": "CEBE Program (DTU + Aalborg + Aarhus + SDU)",
+      "requirements": "PhD in hydrology, water resources, environmental engineering, or related field\nExperience in extreme value statistics and data science\nFamiliarity with remote sensing data products and climate projections\nProgramming skills (Python/R)\nEnglish proficiency",
+      "ddl": "2026.12.01",
+      "ddl_note": "DTU Lyngby Campus; posted 10/19/2026",
+      "progress": "",
+      "status": "In Progress",
+      "result": "",
+      "link": "https://www.egu.eu/jobs/8673/",
+      "desc": "Postdoc in Hydrological Extremes Across Scales, Hazards and Impacts for Resilient Water and Infrastructure Systems at DTU Sustain, Water Systems Section. Focus on multi-hazard hydrological statistics, risk-based design of water infrastructure, and climate adaptation. Part of CEBE research programme involving 4 Danish universities.",
+      "addedDate": "2026-11-10",
+      "source": "EGU Jobs"
+    },
+    {
+      "id": 1793491200003,
+      "institution": "Swiss Federal Institute for Forest, Snow and Landscape Research (WSL)",
+      "country": "Switzerland",
+      "position": "Post-doc",
+      "funding": "WSL, 80-100% FTE",
+      "requirements": "PhD in remote sensing, geophysics, environmental physics, or related field\nExperience with microwave remote sensing (SAR and/or passive radiometry)\nStrong programming skills (Python or MATLAB)\nEnglish proficiency",
+      "ddl": "Rolling",
+      "ddl_note": "Posted November 2026; HydraSense project, Pfynwald experimental forest",
+      "progress": "",
+      "status": "In Progress",
+      "result": "",
+      "link": "https://academicpositions.com/ad/swiss-federal-institute-for-forest-snow-and-landscape-research-wsl/2026/postdoc-in-optical-and-microwave-remote-sensing-of-forest-water-dynamics-80-100-fmd/254823",
+      "desc": "PostDoc in Optical and Microwave Remote Sensing of Forest Water Dynamics (HydraSense project). Involves GNSS-T receivers, ground-based microwave radiometers, satellite SAR, and in-situ measurements at the Pfynwald experimental forest site in Switzerland. Focus on forest drought stress monitoring and water dynamics.",
+      "addedDate": "2026-11-10",
+      "source": "Academic Positions"
     }
   ]
 }
