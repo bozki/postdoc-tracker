@@ -1,2 +1,2 @@
 # postdoc-tracker
-Postdoc &amp; academic position tracker for Yingbo Dong
+Postdoc &amp; academic position tracker for Geosciences
